@@ -1,0 +1,26 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+termcolor = "*"
+schedule = "*"
+tts = "*"
+prettytable = "*"
+webdriver-manager = "*"
+selenium-firefox = "*"
+selenium = "*"
+g4f = "*"
+moviepy = "*"
+pillow = "==9.5.0"
+yagmail = "*"
+assemblyai = "*"
+srt-equalizer = "*"
+undetected-chromedriver = "*"
+platformdirs = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "*"
